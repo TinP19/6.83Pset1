@@ -1,0 +1,12 @@
+einops
+matplotlib
+scipy
+trimesh
+pytest
+tqdm
+torch
+torchvision
+opencv-python
+scikit-image
+numpy
+notebook
